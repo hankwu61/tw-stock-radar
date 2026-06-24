@@ -1,0 +1,132 @@
+{
+  "_comment": "Seed universe for Taiwan stocks scripts/seed_demo.py. Edit freely. Categories: holdings.category in {core, high_focus}; watchlist.category in {high_focus, general}.",
+  "holdings": [
+    {
+      "symbol": "2330.TW",
+      "name": "台積電",
+      "shares": 1000,
+      "avg_cost": 920.0,
+      "category": "core",
+      "theme_tags": "semis,foundry,ai",
+      "stop_loss": 850.0,
+      "take_profit": 1150.0
+    },
+    {
+      "symbol": "2303.TW",
+      "name": "聯電",
+      "shares": 2000,
+      "avg_cost": 52.0,
+      "category": "core",
+      "theme_tags": "semis,foundry",
+      "stop_loss": 48.0,
+      "take_profit": 65.0
+    },
+    {
+      "symbol": "0050.TW",
+      "name": "元大台灣50",
+      "shares": 3000,
+      "avg_cost": 70.0,
+      "category": "core",
+      "theme_tags": "etf,market",
+      "stop_loss": 160.0,
+      "take_profit": 210.0
+    },
+    {
+      "symbol": "2454.TW",
+      "name": "聯發科",
+      "shares": 500,
+      "avg_cost": 1220.0,
+      "category": "core",
+      "theme_tags": "semis,ic_design,ai",
+      "stop_loss": 1100.0,
+      "take_profit": 1500.0
+    },
+    {
+      "symbol": "2317.TW",
+      "name": "鴻海",
+      "shares": 1500,
+      "avg_cost": 185.0,
+      "category": "core",
+      "theme_tags": "ems,assembly,ai",
+      "stop_loss": 170.0,
+      "take_profit": 240.0
+    },
+    {
+      "symbol": "2308.TW",
+      "name": "台達電",
+      "shares": 800,
+      "avg_cost": 360.0,
+      "category": "core",
+      "theme_tags": "power,electronics,ev",
+      "stop_loss": 320.0,
+      "take_profit": 450.0
+    }
+  ],
+  "high_focus": [
+    {
+      "symbol": "2382.TW",
+      "name": "廣達",
+      "theme_tags": "server,ai,ems",
+      "watch_level": 5,
+      "target_buy_low": 270,
+      "target_buy_high": 295,
+      "reason": "AI 伺服器龍頭，出貨動能強"
+    },
+    {
+      "symbol": "3231.TW",
+      "name": "緯創",
+      "theme_tags": "server,ai,ems",
+      "watch_level": 4,
+      "target_buy_low": 100,
+      "target_buy_high": 112,
+      "reason": "AI 伺服器基板代工，本益比具吸引力"
+    },
+    {
+      "symbol": "3034.TW",
+      "name": "聯詠",
+      "theme_tags": "ic_design,ddi",
+      "watch_level": 4,
+      "target_buy_low": 520,
+      "target_buy_high": 550,
+      "reason": "驅動IC龍頭，高配息與穩定獲利"
+    },
+    {
+      "symbol": "3008.TW",
+      "name": "大立光",
+      "theme_tags": "lens,optics",
+      "watch_level": 4,
+      "target_buy_low": 2100,
+      "target_buy_high": 2350,
+      "reason": "高階光學鏡頭，潛望式鏡頭滲透率提升"
+    }
+  ],
+  "general": [
+    "2881.TW",
+    "2882.TW",
+    "2002.TW",
+    "1101.TW",
+    "2412.TW",
+    "0056.TW",
+    "00878.TW",
+    "00929.TW",
+    "00919.TW",
+    "2379.TW",
+    "2345.TW",
+    "3711.TW",
+    "2603.TW",
+    "2609.TW",
+    "2615.TW",
+    "2357.TW",
+    "2324.TW",
+    "2356.TW",
+    "2886.TW",
+    "2884.TW",
+    "2891.TW",
+    "2892.TW",
+    "2885.TW",
+    "2880.TW",
+    "5880.TW",
+    "2890.TW",
+    "2887.TW"
+  ]
+}
